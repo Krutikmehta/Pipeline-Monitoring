@@ -1,0 +1,12 @@
+{"timestamp":"2025-11-08T09:12:47.022Z","event":"FAILURE_DETECTED","component":"database","details":{}}
+{"timestamp":"2025-11-08T09:12:47.022Z","event":"RECOVERY_ATTEMPT","component":"database","details":{"attempt":1}}
+{"timestamp":"2025-11-08T09:12:47.025Z","event":"FAILURE_DETECTED","component":"Document store","details":{}}
+{"timestamp":"2025-11-08T09:12:47.026Z","event":"RECOVERY_ATTEMPT","component":"Document store","details":{"attempt":1}}
+{"timestamp":"2025-11-08T09:12:47.030Z","event":"FAILURE_DETECTED","component":"cache","details":{}}
+{"timestamp":"2025-11-08T09:12:47.030Z","event":"RECOVERY_ATTEMPT","component":"cache","details":{"attempt":1}}
+{"timestamp":"2025-11-08T09:12:50.424Z","event":"RECOVERY_SUCCESS","component":"cache","details":{}}
+{"timestamp":"2025-11-08T09:12:50.447Z","event":"RECOVERY_SUCCESS","component":"Document store","details":{}}
+{"timestamp":"2025-11-08T09:12:50.482Z","event":"RECOVERY_SUCCESS","component":"database","details":{}}
+{"timestamp":"2025-11-08T09:13:07.025Z","event":"FAILURE_DETECTED","component":"validation_service","details":{}}
+{"timestamp":"2025-11-08T09:13:07.025Z","event":"RECOVERY_ATTEMPT","component":"validation_service","details":{"attempt":1}}
+{"timestamp":"2025-11-08T09:13:10.356Z","event":"RECOVERY_SUCCESS","component":"validation_service","details":{}}
